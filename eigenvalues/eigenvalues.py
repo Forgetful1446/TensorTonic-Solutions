@@ -5,7 +5,7 @@ def calculate_eigenvalues(matrix: list) -> np.ndarray:
     Returns a sorted NumPy array of real eigenvalues.
     """
     # Write code here
-    eigenvalues = np.linalg.eigvals(np.array(matrix))
+    eigenvalues = np.linalg.eigvals(np.array(matrix , dtype=float))
 
-    return np.sort(np.float64(eigenvalues))
+    return np.sort((eigenvalues.real))
 
