@@ -12,6 +12,6 @@ def finite_difference_derivative(coefficients: list, x: float, h: float) -> tupl
 def horner(coefficients: list, x: float):
     result = 0
     
-    for c in coefficients[::-1]:
+    for c in reversed(coefficients):
         result = result * x + c
-    return result
+    return float(result)
